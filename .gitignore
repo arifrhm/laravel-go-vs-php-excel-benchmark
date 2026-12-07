@@ -1,0 +1,10 @@
+.DS_Store
+data_1m.xlsx
+.env
+**/.env
+**/node_modules/
+**/vendor/
+app-go/app
+app-php/storage/*.key
+app-php/bootstrap/cache/*.php
+!app-php/bootstrap/cache/.gitignore
